@@ -1,29 +1,33 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.17",
-    "date":  "2026-11-25T16:00:30+09:00",
+    "version":  "0.22.18",
+    "date":  "2026-11-30T08:49:50+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.17-setup.exe",
-                      "size":  13593375,
-                      "sha256":  "7b5f9a76ef3e043794436194f955f9ff8f7f5953d39d719c41524e80a18ca597",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.17/ClaudeBook-0.22.17-setup.exe"
+                      "name":  "ClaudeBook-0.22.18-setup.exe",
+                      "size":  13616570,
+                      "sha256":  "932434b9ab08412627b74e3cfea98217cc7580125f65594415104128bc638248",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.18/ClaudeBook-0.22.18-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.17.apk",
+                      "name":  "ClaudeBook-0.22.18.apk",
                       "size":  62726,
-                      "sha256":  "93321a0cb1e4087d528d7a66cb1e64a98d78355723c280299471ecd20b4a9e34",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.17/ClaudeBook-0.22.17.apk"
+                      "sha256":  "6bdf4088506d7a0a17ad11f1ad927994cfecfd1f00e02d5fdb6922e68c0a8576",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.18/ClaudeBook-0.22.18.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.17.html",
-                      "size":  2490554,
-                      "sha256":  "d35c5a6bd27a32bed4c2f280f56bdef48bffdc87ce56308692e63782063c7dd6",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.17/ClaudeBook-guide-0.22.17.html"
+                      "name":  "ClaudeBook-guide-0.22.18.html",
+                      "size":  2491022,
+                      "sha256":  "cc787d8a3c93dddcda944066ee60e2bbb73a33ff0d9c0dc1c052c7c9d3bd1fc8",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.18/ClaudeBook-guide-0.22.18.html"
                   }
               ],
-    "signature":  "OupHi5TcYcQbnrAXjd+y0ay0vPmS43vRQ/qw7A+cvk9InLpdjIBVNuxLoAwPm5wQKDxDblF9AUMC1bIEeA2VCg==",
+    "signature":  "zp5bjPQhzoWzjkKJNU5MW0ImoUpsBvBOT6Z3iz0brKvYAKXJBv0DqoYLxBkODOB89lQzeASKTKCluJEVV5OwDw==",
     "notes":  [
-                  "수정: 업데이트하거나 끌 때마다 ClaudeBook이 오류(0x87A)로 끝나며 덤프 파일(35MB)을 남기고 종료가 몇 초 늦어지던 것. 앱이 끝날 때 화면 장치를 놓다가 그래픽 드라이버(DXGI)가 거부해 생긴 일로, 저장과 설치는 그동안에도 정상이었어요. 이 판으로 업데이트할 때는 끝나는 앞판이 고치기 전이라 한 번 더 남을 수 있어요"
+                  "수정: 사무실: 에이전트가 그림을 보고 정해 달라고 물어도 말풍선에는 경로 글만 보이고, 대화를 열면 이미 다른 이야기가 흘러가 그 그림을 찾을 수 없던 것을 고쳤어요",
+                  "수정: Codex로 고른 새 대화(사무실의 Codex 사람 포함)가 첫 말을 보내기 전까지 \"OpenRouter · codex\"로 보이고, 모델 단추가 OpenRouter 목록을 열고, Codex 모델을 고르면 \"OpenRouter 모델 이름만 쓸 수 있어요\"로 막히고, OpenRouter 키가 없으면 보내기도 막히던 것을 고쳤어요. 이제 Codex 모델 목록이 뜨고 리모트 단추(Claude 전용)도 숨겨요",
+                  "개선: 사무실: 결정 말풍선을 누르면 결정 창이 떠요. 질문 전체, 그림(창 폭에 맞춰 크게, 누르면 그림 보기 앱으로), 영상·문서 파일 단추, 선택 단추, \"다른 답\" 입력칸, 대화 열기가 한곳에 있어요. 말풍선에는 \"그림 2장 · 눌러서 보기\"처럼 보일 것이 있다고 알려요",
+                  "개선: 에이전트가 결정을 물을 때 보여 줄 그림·영상·문서를 함께 넘겨요(agent_ask_user의 files). 넘기지 않아도 질문 글 속 경로를 찾아 보여 줘요: 파일 경로, 폴더 경로 아래에 이름만 늘어놓은 파일, 앞 경로와 같은 폴더의 다른 이름까지. 업데이트 전에 물어 둔 결정도 처음 보일 때 찾아요. 결정 창에 \"폴더 열기\" 단추도 있어요",
+                  "개선: 사무실: \"보고 N건 보류\" 말풍선을 누르면 보고 창이 떠요. 왜 멈췄는지(사용자 말 없이 아주 여러 번 오가 사용량을 쓰지 않게 멈춤), 누가 무엇을 보냈는지(보고·알림·막힘, 긴 것은 펼쳐 보기)가 보이고, \"보고 넘기기(이어서 진행)\" 한 번으로 넘기거나 팀장에게 할 말을 적어 함께 넘길 수 있어요"
               ]
 }
