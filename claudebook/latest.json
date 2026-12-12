@@ -1,35 +1,31 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.20",
-    "date":  "2026-12-11T22:40:30+09:00",
+    "version":  "0.22.21",
+    "date":  "2026-12-12T12:31:38+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.20-setup.exe",
-                      "size":  13824833,
-                      "sha256":  "124471715c76d122c40b4746197b4a807e5ee9068b0946238c4a4f12ac6f2f22",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.20/ClaudeBook-0.22.20-setup.exe"
+                      "name":  "ClaudeBook-0.22.21-setup.exe",
+                      "size":  13818047,
+                      "sha256":  "c8ec1e6a14141847b0b0481fd668f6802b8dcb4006e363ce5405bba7d59b74a1",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-0.22.21-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.20.apk",
+                      "name":  "ClaudeBook-0.22.21.apk",
                       "size":  62726,
-                      "sha256":  "455f5720e91d2d9a6ef8de51dfc0b168175a0c9967e8079dbbae2d95ca272889",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.20/ClaudeBook-0.22.20.apk"
+                      "sha256":  "2ec0ebe15e6549b98170129c78aece24789a84dced72df3ce4dc0b2482b6f852",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-0.22.21.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.20.html",
+                      "name":  "ClaudeBook-guide-0.22.21.html",
                       "size":  2491022,
-                      "sha256":  "44e01752e39609598ae09e7bd42c6c60dd98f8135a03d240fae80abbbcfb4d1c",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.20/ClaudeBook-guide-0.22.20.html"
+                      "sha256":  "73feff859b2269adc4b2252adc0e93061a3f05aeb082edbb0078a77928667096",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-guide-0.22.21.html"
                   }
               ],
-    "signature":  "NHhQkGEl+tBhnPpp8pcUWECPZH/APVSsPXQps11sYjPTKzGB+bU47FDejxPEFwLiD2nBWUp4TjCyH6LG9uTmBQ==",
+    "signature":  "MVoJRTzGt1JIYnZp95MXdB6PcLmSH7aR9dNU8vo6+DIu0Uiy6tWkoDuwgVbjn8qUqV+xAOhR1tcwvpHssGQYDQ==",
     "notes":  [
-                  "수정: 사무실: 에이전트를 /clear로 새로 시작해도 그 사람의 업무 일지(팀장·PD면 팀·스튜디오 문서)가 그대로 남아, 새 대화가 요약 뒤 다시 읽으면서 지난 대화의 \"지금 상태\"·열린 일을 제 일로 이어 가던 것을 고쳤어요. 이제 /clear하면 그 문서를 `docs/team/_지난 기록/\u003c이름\u003e-\u003c날짜시각\u003e.md`로 옮기고(지우지 않음), 사용자가 계속 지키라고 한 \"## 사용자 선호\" 칸만 새 문서에 남겨요. 다른 PC에서 도는 사람은 그 PC의 파일이라 건드리지 않아요",
-                  "수정: 사무실: 주간 사용량 한도에 걸렸던 사람이 한도가 풀려 다시 일하는데도 머리 위 \"사용량 한도에 걸려 멈췄어요\" 말풍선이 계속 떠 있던 것을 고쳤어요. 한도 기록에 적힌 풀리는 때(주간 한도는 며칠 뒤)만 믿고 기다렸기 때문이에요. 이제 다시 일하기 시작하거나 턴이 한도 없이 끝나면 바로 지워요 (또 한도에 걸리면 다시 떠요)",
-                  "수정: 같은 이름으로 덮어쓴 그림이 앱을 다시 켤 때까지 옛 그림으로 보이던 것을 고쳤어요 (사무실 결정 창, 대화와 문서 속 그림). 이제 창을 띄워 둔 채로도 1~2초 안에 새 그림으로 바뀌고, 크기가 달라지면 자리도 새로 잡아요. 쓰는 중인 파일이면 다 써질 때까지 앞의 그림을 보여 줘요",
-                  "수정: 웹·폰: 열어 둔 대화 속 그림도 같은 이름으로 덮어쓰면 새로 고침 없이 새 그림으로 바뀌어요",
-                  "수정: 폰: 앱이 없는 안드로이드 폰에서 짝짓기 QR을 찍고 \"앱에서 열기\"를 누르면 짝지어지지 않고 같은 화면에 머물던 것을 고쳤어요. 이제 안내대로 그 브라우저에서 바로 짝지어져요",
-                  "개선: 새 대화에서 **Gemini**를 고를 수 있어요 (설정 → Gemini). Google 계정(Google AI Pro·Ultra 포함)은 Antigravity CLI로, API 키는 Gemini CLI로 돌아요. 설정에서 설치, Google 로그인, 연결 확인을 할 수 있고, 도구·권한 확인·기록·이어 쓰기·멈추기는 Claude 대화와 같은 화면이에요. 웹·폰의 새 세션에서도 고를 수 있어요. Windows 환경 변수에 Gemini API 키가 있어도 설정에 직접 넣지 않았으면 쓰지 않아, 모르는 사이에 사용량 요금이 나가지 않아요. 연 대화는 Claude와 서로 바꿀 수 없고, 사무실 에이전트와 휴대폰 리모트에는 아직 쓸 수 없어요",
-                  "개선: 설정: Claude Code의 새 실험 기능 **Code Mode**를 켤 수 있어요 (설정 → \"Code Mode (실험)\"). 켜면 Claude가 도구를 하나씩 부르지 않고 JavaScript를 써서 여러 도구를 한 번에 불러요. 새로 시작하는 대화부터 적용되고 사무실 에이전트도 같아요. Code Mode로 시작한 대화는 끄고 이어 쓰면 Claude Code가 거절하므로, ClaudeBook이 기억했다가 그 대화만은 늘 Code Mode로 열어요. 대화 화면에는 \"코드\" 줄(쓴 코드와 돌려준 값)과 그 안의 도구 호출(읽기·쓰기·명령 등)이 따로 보이고, 권한 확인도 호출마다 평소처럼 와요. 모델 칸에 \"· 코드\"가 붙으면 Code Mode 대화예요. Claude Code 2.1.323 이상, Anthropic 계정 직접 연결, Opus·Sonnet·Haiku 5.5와 Fable 5.2에서만 되고 OpenRouter·로컬·Codex 대화에는 쓰지 않아요"
+                  "수정: 보안: Gemini 대화에서 명령 글이 특정한 꼴로 끝나면 ClaudeBook 자체 도구(작업자에게 묻기·알리기 등)로 잘못 알아보아, 그 명령이 묻지 않고 실행될 수 있던 것을 고쳤어요 (0.22.20). 이제 글이 아니라 도구 종류로 가리고, 분명하지 않으면 사용자에게 물어요. 이 PC의 기록에서 실제로 일어난 흔적은 없었어요",
+                  "수정: 사무실: Gemini 팀원이 윗사람의 답을 3분 넘게 기다리면 Gemini 쪽에서 끊겨 그 답을 잃던 것을 고쳤어요. 2분 30초가 지나면 \"답은 나중에 메시지로 와요\"로 돌려주고, 답이 오면 메시지로 보내요",
+                  "개선: 사무실: 팀원 설정의 \"실행\"에서 **Gemini**를 고를 수 있어요 (모델도 고름, 생각 단계는 모델 이름에 들어 있어 에포트 칸은 없어요). 쓰던 Gemini 대화를 사무실로 데려와도 Gemini로 알아봐요. 묻기·알리기 같은 사무실 도구도 그대로 써요"
               ]
 }
