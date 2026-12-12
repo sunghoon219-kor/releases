@@ -1,31 +1,30 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.21",
-    "date":  "2026-12-12T12:31:38+09:00",
+    "version":  "0.22.22",
+    "date":  "2026-12-12T13:45:23+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.21-setup.exe",
-                      "size":  13818047,
-                      "sha256":  "c8ec1e6a14141847b0b0481fd668f6802b8dcb4006e363ce5405bba7d59b74a1",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-0.22.21-setup.exe"
+                      "name":  "ClaudeBook-0.22.22-setup.exe",
+                      "size":  13831159,
+                      "sha256":  "6f1d36e6ca0ab4b0c041f9cce5f13bb409e8693bcda8da69729fd8edf88fb5fe",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.22/ClaudeBook-0.22.22-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.21.apk",
+                      "name":  "ClaudeBook-0.22.22.apk",
                       "size":  62726,
-                      "sha256":  "2ec0ebe15e6549b98170129c78aece24789a84dced72df3ce4dc0b2482b6f852",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-0.22.21.apk"
+                      "sha256":  "7b260858f9869b4110cddcc417f0c7cc82d544c8713a2f2a5b69bb0ebde702eb",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.22/ClaudeBook-0.22.22.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.21.html",
+                      "name":  "ClaudeBook-guide-0.22.22.html",
                       "size":  2491022,
-                      "sha256":  "73feff859b2269adc4b2252adc0e93061a3f05aeb082edbb0078a77928667096",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.21/ClaudeBook-guide-0.22.21.html"
+                      "sha256":  "274da27e2474cd8ec7e53514c15862e9ff5b676c07acf64b96666c2ba3248967",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.22/ClaudeBook-guide-0.22.22.html"
                   }
               ],
-    "signature":  "MVoJRTzGt1JIYnZp95MXdB6PcLmSH7aR9dNU8vo6+DIu0Uiy6tWkoDuwgVbjn8qUqV+xAOhR1tcwvpHssGQYDQ==",
+    "signature":  "5XgJe2jMk2gNqy+Zob9b3zI2cb1jGpB4xMEYdKztjuoq4n/bNY718WSb3TpirbtGHDCd3St1JqGuEkQPI6dbAg==",
     "notes":  [
-                  "수정: 보안: Gemini 대화에서 명령 글이 특정한 꼴로 끝나면 ClaudeBook 자체 도구(작업자에게 묻기·알리기 등)로 잘못 알아보아, 그 명령이 묻지 않고 실행될 수 있던 것을 고쳤어요 (0.22.20). 이제 글이 아니라 도구 종류로 가리고, 분명하지 않으면 사용자에게 물어요. 이 PC의 기록에서 실제로 일어난 흔적은 없었어요",
-                  "수정: 사무실: Gemini 팀원이 윗사람의 답을 3분 넘게 기다리면 Gemini 쪽에서 끊겨 그 답을 잃던 것을 고쳤어요. 2분 30초가 지나면 \"답은 나중에 메시지로 와요\"로 돌려주고, 답이 오면 메시지로 보내요",
-                  "개선: 사무실: 팀원 설정의 \"실행\"에서 **Gemini**를 고를 수 있어요 (모델도 고름, 생각 단계는 모델 이름에 들어 있어 에포트 칸은 없어요). 쓰던 Gemini 대화를 사무실로 데려와도 Gemini로 알아봐요. 묻기·알리기 같은 사무실 도구도 그대로 써요"
+                  "수정: 사무실: 팀원 설정의 Codex 모델 칸이 코드에 박힌 옛 목록(4개, 그중 2개는 없는 모델)만 보여 주어 Codex를 업데이트해도 GPT-6.3 같은 새 모델을 고를 수 없던 것을 고쳤어요. 이제 Codex가 알려 주는 목록(5분마다 받음)을 그대로 보여 줘요",
+                  "개선: 사무실: Codex 팀원의 모델 칸 \"기본\"에 실제로 쓰이는 모델이 함께 보여요 (예: \"기본 (GPT-6.3-Astra)\")"
               ]
 }
