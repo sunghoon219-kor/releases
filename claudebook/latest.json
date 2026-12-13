@@ -1,31 +1,30 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.24",
-    "date":  "2026-12-13T14:15:47+09:00",
+    "version":  "0.22.25",
+    "date":  "2026-12-13T23:36:11+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.24-setup.exe",
-                      "size":  13872230,
-                      "sha256":  "0dcf5be6a9bec1fa9bfb4358db899f7642edeb55130f406aed78152ce49fd771",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-0.22.24-setup.exe"
+                      "name":  "ClaudeBook-0.22.25-setup.exe",
+                      "size":  13868195,
+                      "sha256":  "cda1c93851402b477aa07d20ce0d8e6a0b145161efa87a3f4e43bb784b1d1d28",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.25/ClaudeBook-0.22.25-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.24.apk",
+                      "name":  "ClaudeBook-0.22.25.apk",
                       "size":  62726,
-                      "sha256":  "b734411265ec7d3df961ddbe15a49e44180c4ad709648a6cecaad95c2a59b23c",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-0.22.24.apk"
+                      "sha256":  "5e91d24d6359f12f1b8caa785aa72e9ce78f83e92774cc9b633d23ed317b8dc8",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.25/ClaudeBook-0.22.25.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.24.html",
+                      "name":  "ClaudeBook-guide-0.22.25.html",
                       "size":  2491022,
-                      "sha256":  "71176cea6cab492a77685bb315d65f97c66655bc7b2fbb43a1a6a6b06e76e2bf",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-guide-0.22.24.html"
+                      "sha256":  "ddfd04874bf59328ae3f630c63ab7af76e5506b50568cd07289850709d25ed85",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.25/ClaudeBook-guide-0.22.25.html"
                   }
               ],
-    "signature":  "J1e6cNA+yW4VEKs39/JjcXgF30bjGW3S98qABzOGwLh+DDKz7qJrSmK/59OJKGb3vp+EYV8AKUw+/vwR6Ad6Bg==",
+    "signature":  "N8zrgKmwbiDeguiB9AL9rQR5y15glkKUvVYLZcpzAjZwE9kbmK6jxB9IY23ZD6JxBBow7TkfFACKls2hblBmDg==",
     "notes":  [
-                  "개선: 대화: 접힌 \"생각\" 줄에 그 생각의 요지가 한 줄로 보여요. 생각하는 동안에는 \"생각하는 중 7초 · 지금 하는 일\"처럼 마지막 문장이 보여요 (Gemini, 생각을 보여 주는 Claude. Codex는 생각 내용을 주지 않아 시간만 보여요)",
-                  "개선: 대화: 설명이 없는 명령 줄(Codex·Gemini)에 \"읽기 a.md\", \"찾기 TODO (src)\", \"실행 rf.exe auto-rig\"처럼 무엇을 하는지 짧게 보여요. 원래 명령은 펼치면 그대로 있어요",
-                  "개선: Codex·Gemini 대화·팀원: 단계가 바뀔 때마다 한 문장으로 먼저 알리게 안내해요 (Claude처럼 진행 과정을 볼 수 있게)"
+                  "수정: 휴대폰·웹 화면: 사용량 줄에서 Codex가 아닌 곳의 사용률도 \"Codex\"라는 이름으로 보이던 것을 고쳤어요",
+                  "개선: 사용량: Gemini(Antigravity)의 요금제 사용률이 보여요. 계정·사용량 창에 \"Google · Gemini\" 칸(5시간·7일 한도, Claude·GPT 묶음 한도, 묶음마다 한도를 같이 쓰는 모델)이 생기고, 위쪽 막대에도 \"Gemini 7일\"이 붙어요. 5분마다 받아요"
               ]
 }
