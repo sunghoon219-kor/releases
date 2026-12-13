@@ -1,30 +1,31 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.23",
-    "date":  "2026-12-12T23:42:13+09:00",
+    "version":  "0.22.24",
+    "date":  "2026-12-13T14:15:47+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.23-setup.exe",
-                      "size":  13826906,
-                      "sha256":  "b7bdcf3e644b8b14beb0cb0345a1e658722c7665c1871e2f6da8ba35702f8577",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.23/ClaudeBook-0.22.23-setup.exe"
+                      "name":  "ClaudeBook-0.22.24-setup.exe",
+                      "size":  13872230,
+                      "sha256":  "0dcf5be6a9bec1fa9bfb4358db899f7642edeb55130f406aed78152ce49fd771",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-0.22.24-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.23.apk",
+                      "name":  "ClaudeBook-0.22.24.apk",
                       "size":  62726,
-                      "sha256":  "e00c8b57384617374f5d1924001468f93d6f34c3241b7fbb3f6b8c601a1efa33",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.23/ClaudeBook-0.22.23.apk"
+                      "sha256":  "b734411265ec7d3df961ddbe15a49e44180c4ad709648a6cecaad95c2a59b23c",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-0.22.24.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.23.html",
+                      "name":  "ClaudeBook-guide-0.22.24.html",
                       "size":  2491022,
-                      "sha256":  "2f73bec30ba78ac25062d86b79385a40bce3997a74c43f863e7377fa1126fbd7",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.23/ClaudeBook-guide-0.22.23.html"
+                      "sha256":  "71176cea6cab492a77685bb315d65f97c66655bc7b2fbb43a1a6a6b06e76e2bf",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.24/ClaudeBook-guide-0.22.24.html"
                   }
               ],
-    "signature":  "hg4xanEN2V6H7o0CEA9iIzsbx33BGlQ7SZbWbQG1k7MB9OVOih5eFouAqPagQlRKKa1VUm/w6f9yV24nIjrfAQ==",
+    "signature":  "J1e6cNA+yW4VEKs39/JjcXgF30bjGW3S98qABzOGwLh+DDKz7qJrSmK/59OJKGb3vp+EYV8AKUw+/vwR6Ad6Bg==",
     "notes":  [
-                  "수정: Gemini 대화·팀원: 지시를 마친 뒤 앞서 돌려 둔 명령이 끝나 Gemini가 혼자 일을 이어 가면, 그 일이 끝나도 \u0027작업 중\u0027으로 남고 중지도 되지 않던 것을 고쳤어요. 이제 혼자 시작한 일도 시작과 끝을 알아보고(90초 동안 조용하면 끝, 오래 도는 명령이 열려 있으면 기다림), 그동안 보낸 말도 막히지 않아요",
-                  "수정: Gemini 대화·팀원: 중지를 눌러도 Gemini가 답하지 않으면 계속 \u0027작업 중\u0027이던 것을 고쳤어요. 이제 10초 안에 멈춰요"
+                  "개선: 대화: 접힌 \"생각\" 줄에 그 생각의 요지가 한 줄로 보여요. 생각하는 동안에는 \"생각하는 중 7초 · 지금 하는 일\"처럼 마지막 문장이 보여요 (Gemini, 생각을 보여 주는 Claude. Codex는 생각 내용을 주지 않아 시간만 보여요)",
+                  "개선: 대화: 설명이 없는 명령 줄(Codex·Gemini)에 \"읽기 a.md\", \"찾기 TODO (src)\", \"실행 rf.exe auto-rig\"처럼 무엇을 하는지 짧게 보여요. 원래 명령은 펼치면 그대로 있어요",
+                  "개선: Codex·Gemini 대화·팀원: 단계가 바뀔 때마다 한 문장으로 먼저 알리게 안내해요 (Claude처럼 진행 과정을 볼 수 있게)"
               ]
 }
