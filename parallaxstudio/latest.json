@@ -1,0 +1,23 @@
+{
+    "name":  "ParallaxStudio",
+    "version":  "0.2.0",
+    "date":  "2026-12-14T08:52:01+09:00",
+    "files":  [
+                  {
+                      "name":  "ParallaxStudio-0.2.0-setup.exe",
+                      "size":  7683857,
+                      "sha256":  "5fc80d2e62065c75c3b13f184912c2afadbb8c1658f2005d6b546156f0c740d5",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.0/ParallaxStudio-0.2.0-setup.exe"
+                  }
+              ],
+    "signature":  "uMG9D22f8okE9G1gy7pjDb2/eG+ChynhsODDhgVSaRmxdKhhaHYc8q04vmwI5JhvqFab6dO1glHM/WRtQ7U4CA==",
+    "notes":  [
+                  "수정: Rust 스튜디오 및 Unity 셰이더에서 배경 심도 흐림(`blur_sigma`)이 실제 화면에 반영되지 않던 문제 수정 (실시간 가우시안 블러 + 17-tap 다중 링 DOF 셰이더)",
+                  "수정: 작업 폴더가 외부에서 이동·삭제되었을 때 패닉 없이 복구 배너와 최근 목록 상태 표시로 안전 대응",
+                  "개선: 스튜디오 공용 디자인 시스템(`UiKit` 5종 색 테마·3단계 글자 밝기·편집기 밀도) 전면 통일 적용",
+                  "개선: 프로젝트 전체 라이프사이클 구현: 새 프로젝트(외곽 테두리 자동 크롭)·열기·최근 작업 목록·저장(`Ctrl+S`)·다른 이름 저장·미저장 닫기/전환 경고·실행 취소/다시 실행(`Ctrl+Z`/`Ctrl+Y`)",
+                  "개선: Windows DPAPI 암호 키(`~/.secrets/gemini.dpapi`) 기반 스튜디오 내장 AI 구역 분석 및 레이어 추출(유료 호출 전 예상 금액 승인 모달·429/503 Fail-Fast·실패 층 단일 재시도)",
+                  "개선: 원화 효과 레이어 연결 성분(BFS) 조각 추출 → 스프라이트 시트 아틀라스 패킹 및 `particle_spec.json` / `.p25d` 유니티 번들 내보내기",
+                  "개선: 경량 Unity 6 UPM 패키지(`com.parallax25d.runtime`: WorldRig·UGUICard 원클릭 임포터, 네이티브 `ParticleSystem` 빌더, `Unity-AI-ParticleSystem` 패턴 어댑터) 및 콘솔 숨김 60fps MP4 렌더링 연동"
+              ]
+}
