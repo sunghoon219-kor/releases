@@ -1,17 +1,21 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.2",
-    "date":  "2026-12-14T13:58:43+09:00",
+    "version":  "0.2.3",
+    "date":  "2026-12-14T14:22:45+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.2-setup.exe",
-                      "size":  7757144,
-                      "sha256":  "5d28291c68e340dce4003340418a94a49add348b68227186590fa8fbeee0f8a8",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.2/ParallaxStudio-0.2.2-setup.exe"
+                      "name":  "ParallaxStudio-0.2.3-setup.exe",
+                      "size":  8110154,
+                      "sha256":  "600707794132d9d92b24be407bd0cdf7d9eb48c2c56e29a6158ce2d024047763",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.3/ParallaxStudio-0.2.3-setup.exe"
                   }
               ],
-    "signature":  "y9TAvFiAVuIZdDt8k/v12UQ8Vfgw4VppdJK6rbKbEY77WeSmOPV15Iqrajjf8pcmIhbV8HQVkhePTfz/OIMJCA==",
+    "signature":  "nG/2dOcW/aaJrvgwv5+ct96u9TV1/T9Mqn3yQ+q59y2VPJMXa/TBc+HO+ypiEZbGN3tz+oy51WGhMMPUQIHPAw==",
     "notes":  [
-                  "수정: Windows에서 ParallaxStudio를 실행할 때 함께 뜨던 검은 커맨드(콘솔) 창을 제거하고, CLI 점검 옵션 실행 시 터미널 출력은 유지되도록 수정"
+                  "수정: `eframe` 클립보드 기능(`clipboard`)을 활성화해 DPAPI API 키 입력창을 포함한 앱 전체에서 `Ctrl+C`/`Ctrl+V`/`Ctrl+X` 복사·붙여넣기가 동작하지 않던 문제 수정",
+                  "수정: 새 프로젝트 생성 시 `D:\\25d-tasks` 고정 경로로 인해 `D:` 드라이브가 없는 PC나 다른 출력 경로에서 실패하던 문제와, WebP·BMP·GIF·TIFF·확장자 불일치 이미지를 불러오지 못하던 문제 수정",
+                  "수정: 4096px을 초과하는 고해상도 원화 로드 시 GPU 프리뷰 텍스처 제한에 걸리지 않도록 표시용 텍스처만 안전 축소 처리 (저장 파일은 원본 해상도 유지)",
+                  "개선: DPAPI API 키 입력 창에 입력 폭 확대, 원클릭 `클립보드 붙여넣기` 버튼, 입력 글자 수 표시 추가",
+                  "개선: `+ 새 프로젝트` 전용 창을 추가해 어느 경로의 원본 이미지든(파일 선택·경로 붙여넣기·드래그\u0026드롭) 불러오고, 프로젝트와 output이 생성될 출력 폴더를 직접 지정·기억하도록 개선 (`D:` 미존재 시 `문서\\ParallaxStudio\\tasks` 자동 폴백)"
               ]
 }
