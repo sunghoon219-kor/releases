@@ -1,30 +1,31 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.26",
-    "date":  "2026-12-13T23:45:07+09:00",
+    "version":  "0.22.27",
+    "date":  "2026-12-14T09:47:06+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.26-setup.exe",
-                      "size":  13856637,
-                      "sha256":  "0d3bce4146b39c0be1efd5ba47b7ba6a075db072582017e0bf5a13af351c51ef",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.26/ClaudeBook-0.22.26-setup.exe"
+                      "name":  "ClaudeBook-0.22.27-setup.exe",
+                      "size":  13867777,
+                      "sha256":  "b2f6eee02d578bb1839c5f7930064830f149fdad8d8a59c53e3bc08eb33f243a",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.27/ClaudeBook-0.22.27-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.26.apk",
+                      "name":  "ClaudeBook-0.22.27.apk",
                       "size":  62726,
-                      "sha256":  "27e373428f6631e65ecb93ef4da1632f5a515242412dd9292f005553b54dc62d",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.26/ClaudeBook-0.22.26.apk"
+                      "sha256":  "32fb636c1d0b6f1d1415017eb5023046bde8fa55a4c3a3d465850c600d3ff999",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.27/ClaudeBook-0.22.27.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.26.html",
+                      "name":  "ClaudeBook-guide-0.22.27.html",
                       "size":  2491022,
-                      "sha256":  "813303f28c2ebe72b67d8f5ee62cd19e9b9a06962b348f0dbb4671408b890c63",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.26/ClaudeBook-guide-0.22.26.html"
+                      "sha256":  "c401b51103558e39c39a87a6f19b0f20968a894fd6ebb0fe35fc0c749d3b0621",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.27/ClaudeBook-guide-0.22.27.html"
                   }
               ],
-    "signature":  "GwaLtxOEpW+sOMm7la/7pLdPKNYJxWFEYlbA/3XV8Pex9blY19Yu55uCFUGC+PT1md6jJBEuQPJEbSk0fGXoCw==",
+    "signature":  "cWfxwS9CiaUuUBS6VGqIgtxzAEp8p9pOUTXeNBlMwa8M3Oh8v0SZ3jIHLCM6yx1hYTVb073rdD7BcZFJW7dtDg==",
     "notes":  [
-                  "수정: Gemini 대화·작업자: 모델 이름이 \"Gemini 4.neon.high\"처럼 어색하게 보이던 것을 Antigravity와 같은 이름(\"Gemini 4 Neon (High)\")으로 고쳤어요",
-                  "개선: 작업자 도구: 팀장 대화가 Gemini 작업자도 띄울 수 있어요. model에 \"gemini\"(기본 모델)나 \"gemini-4-neon-high\" 같은 이름을 주면 돼요. Gemini에 연결돼 있지 않거나 없는 모델이면 팀장에게 바로 알려 줘요"
+                  "개선: Gemini 대화: Antigravity의 자동 검토가 사용자에게 넘긴 승인 카드에 왜 넘겼는지가 한 줄로 나와요 (Antigravity가 까닭을 보낸 때만)",
+                  "개선: Gemini 대화: 명령 줄과 승인 카드에 Antigravity가 붙인 짧은 설명(예: \"Check Git version\")이 보여요",
+                  "개선: 사용량: Gemini 대화가 쓴 토큰도 세요. 계정·사용량 창의 Gemini 칸 \"이 PC 토큰\", 쪽별, 세션별에 나와요. 이 판을 깐 뒤의 대화부터 세요"
               ]
 }
