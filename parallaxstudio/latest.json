@@ -1,23 +1,17 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.1",
-    "date":  "2026-12-14T13:48:55+09:00",
+    "version":  "0.2.2",
+    "date":  "2026-12-14T13:58:43+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.1-setup.exe",
-                      "size":  7755729,
-                      "sha256":  "9efb737ac2ecc05b4fd51d5be404e13de6e5941d3c25f8ababc209d8179e0ec7",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.1/ParallaxStudio-0.2.1-setup.exe"
+                      "name":  "ParallaxStudio-0.2.2-setup.exe",
+                      "size":  7757144,
+                      "sha256":  "5d28291c68e340dce4003340418a94a49add348b68227186590fa8fbeee0f8a8",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.2/ParallaxStudio-0.2.2-setup.exe"
                   }
               ],
-    "signature":  "jhL/am/Lssukygn+hHFEnqTV7ThOkP1Fe2C5YKqHvKlZyKW7svL0p8/SLHY9TzBzXnV0eqfhMfsAwMb5Wv64Aw==",
+    "signature":  "y9TAvFiAVuIZdDt8k/v12UQ8Vfgw4VppdJK6rbKbEY77WeSmOPV15Iqrajjf8pcmIhbV8HQVkhePTfz/OIMJCA==",
     "notes":  [
-                  "개선: 기울기 시뮬을 고정된 카드 창 안에서 층들이 3D로 기우는 방식으로 변경하고, `기울기 세기`(기본 30°, 약하게/보통/강하게)와 `원근` 슬라이더를 추가 (프로젝트 저장 및 실행 취소/다시 실행 지원)",
-                  "개선: Unity 패키지도 같은 고정 창 스텐실과 안쪽 기울기 구조로 맞추고, 실행 중 세기·원근·깊이·회전축 조절과 테두리·그림자·광택 켜고 끄기, 여러 카드의 스텐실 번호 자동 배정 지원",
-                  "개선: 앱에서 켠 파티클(`황금 불티`, `원화 조각 파티클`)이 60fps MP4 영상에도 층 깊이와 무이음 반복으로 함께 들어가도록 개선",
-                  "수정: 마우스 반응과 자동 루프에서 화면 끝에 닿은 앞 층의 잘린 변이 드러나던 문제와, 스튜디오 미리보기와 MP4·Unity 출력의 움직임 방향이 다르던 문제 수정",
-                  "수정: URP 선형 색 공간에서 황금 불티 파티클이 주황색으로 진해지던 색 변환 중복 문제와, 겹친 뒤 카드의 파티클이 보이지 않던 문제 수정",
-                  "수정: 기울기 안내 문구가 카드 모서리를 가리던 문제와 긴 층 이름이 이동 단추와 겹치던 화면 배치 수정",
-                  "알려진 점: 기울기 30도부터 그림에 따라 위아래 끝이 창에 잘릴 수 있고, 40도에서는 배경이 조금 부드러워집니다."
+                  "수정: Windows에서 ParallaxStudio를 실행할 때 함께 뜨던 검은 커맨드(콘솔) 창을 제거하고, CLI 점검 옵션 실행 시 터미널 출력은 유지되도록 수정"
               ]
 }
