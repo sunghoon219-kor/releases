@@ -1,35 +1,33 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.28",
-    "date":  "2026-12-14T13:29:10+09:00",
+    "version":  "0.22.29",
+    "date":  "2026-12-14T14:17:21+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.28-setup.exe",
-                      "size":  13904240,
-                      "sha256":  "10a29e82f57508c48347117195facf37c8792ba8b657cf36901d952557ef8845",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.28/ClaudeBook-0.22.28-setup.exe"
+                      "name":  "ClaudeBook-0.22.29-setup.exe",
+                      "size":  13918626,
+                      "sha256":  "0fc0cb880f3be31af9b3512272b9677a36d2ddfb13a70dc123bf7a2f1d45f939",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-0.22.29-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.28.apk",
+                      "name":  "ClaudeBook-0.22.29.apk",
                       "size":  62726,
-                      "sha256":  "79282bddbff28ab9ceaaa7b6e1b5085aea3a8160d1381a48a122b704c6d39314",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.28/ClaudeBook-0.22.28.apk"
+                      "sha256":  "f2d24e9429fc7ed21c8cf49db9deedcbc5f7581dd96795fe7c4396a1870052fb",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-0.22.29.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.28.html",
+                      "name":  "ClaudeBook-guide-0.22.29.html",
                       "size":  2491022,
-                      "sha256":  "ea5a51d5186a96b4c1638cedba1cd28badca876bf04f53cdf0c2a12b5a80c54d",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.28/ClaudeBook-guide-0.22.28.html"
+                      "sha256":  "3ca236fb1723797155858476d7e3e70bfa86de0536cbfa26dde9c79976b18645",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-guide-0.22.29.html"
                   }
               ],
-    "signature":  "WFmZcbo48XluF2/FPZrodJEnBTcjHV9R5oV4pTgSwADDHIZ59qvtAzQZOvIdTKCv+qumJpFJ01tWuDvEHpNcBQ==",
+    "signature":  "A4sg1gTVnuE/AtFVSmESC/mk4OSi0M0HHlBLzpKaoWSFldliMHZcxyvyNo3jNRnDp8JOkSJhd/oF0q0HL577Bg==",
     "notes":  [
-                  "수정: 목록: 사무실에 데려온 세션(AD·TD 등)이 이름 없이 \"…PD의 지시: …\" 같은 제목으로만 보이던 것을 사무실 이름과 자리로 보이게 고쳤어요",
-                  "수정: 사무실: 자리 이름 뒤에 잘린 직책이 붙어 이름이 잘 안 읽히던 것을, 다 들어갈 때만 직책을 붙이게 고쳤어요",
-                  "개선: 입력칸 바로 위에 \"받는 사람\" 줄이 생겼어요. 사무실 사람이면 이름·스튜디오·팀·최근 프로젝트·하는 일이 보이고, 높은 화면에는 내가 그 사람에게 한 말도 나와요. 대화 창·보드 칸·사무실 오른쪽 대화·휴대폰에서 모두 보여요",
-                  "개선: 사무실: 자리 이름 밑에 최근 프로젝트와 하는 일이 나와요. 마우스를 올리면 내가 한 말 3개와 최근에 맡은 일 3개도 보여요",
-                  "개선: 목록·휴대폰: 사무실 사람은 팀장 지시 첫머리 대신 최근 작업이 나와요",
-                  "개선: 빠른 이동(Ctrl+J): 하던 일이나 내가 한 말로도 사람을 찾을 수 있어요",
-                  "개선: 에이전트: 업무 일지 첫 줄에 하는 일을 쉬운 말로 적고, 팀장이 일을 맡길 때 작업 이름을 붙여요. 바뀐 규칙은 사람마다 다음 말에 한 번 붙어요"
+                  "수정: Gemini 대화: 자동(Auto)인데도 푸시·배포 같은 명령마다 확인 카드가 뜨던 것을 고쳤어요. 이제 묻지 않고 바로 실행해요. Antigravity가 보안 경고를 붙인 것과 사용자가 정한 묻기 규칙은 계속 물어요",
+                  "수정: Gemini 대화: 떠 있는 대화에서 모드를 \"확인 건너뛰기\"로 바꿔도 계속 묻던 것을 고쳤어요. 어느 모드로 바꾸든 바로 적용되고, 열려 있던 확인 카드도 새 모드대로 처리돼요",
+                  "수정: Gemini 대화: \"허용 목록만\"을 고르면 거꾸로 전부 허용되던 것을 고쳤어요. 이제 묻지 않고 거절해요",
+                  "개선: 설정에 \"Gemini 자동 모드는 묻지 않기\"가 생겼어요 (처음부터 켜져 있어요). 끄면 예전처럼 물어요. 한 대화만 계속 묻게 하려면 그 대화의 모드를 \"물어보기\"로 바꾸세요",
+                  "개선: Gemini 확인 카드: 왜 물었는지 한 줄과 \"앞으로 묻지 않기\"가 나와요"
               ]
 }
