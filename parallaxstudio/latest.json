@@ -1,17 +1,18 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.7",
-    "date":  "2026-12-15T11:08:47+09:00",
+    "version":  "0.2.8",
+    "date":  "2026-12-15T11:29:14+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.7-setup.exe",
-                      "size":  8758214,
-                      "sha256":  "d26c1affb7a9b3923bbaa69136eec8dcee29586d23d4297d3eebc1bae969ed37",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.7/ParallaxStudio-0.2.7-setup.exe"
+                      "name":  "ParallaxStudio-0.2.8-setup.exe",
+                      "size":  8754208,
+                      "sha256":  "9d6df8f708ee1beb2945e9c14326585533192e7d85099aeabd6e5279a52e4354",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.8/ParallaxStudio-0.2.8-setup.exe"
                   }
               ],
-    "signature":  "W9ZTvfWkslj5lwmd3l1SVzyNfqyE0OihrE9vXfoy1LuwxMnIA2qi1IMkD1bQ+yR+a48EccEMDhmCH+ET+TyCDw==",
+    "signature":  "QGzmUe1u3c5ITpgAfSzi+/4rW5qi8YFuo37M6fduKFHp+3DwdIhRh+N3omruzTymq6D1E9D3zMZBQfzKFuPyCA==",
     "notes":  [
-                  "개선: 사내 공용 배포 체계(Ed25519 서명 + SHA-256 검증 + Inno Setup 무인 설치)와 동일한 인앱 자동 업데이트 기능 추가: 실행 시 및 6시간마다 새 버전 자동 확인, 상단 바 버전·알림 버튼, 상단 업데이트 알림 띠(진행률·바뀐 점·자동 저장 후 원클릭 설치·재실행), `앱 정보 · 업데이트` 창(`[업데이트 확인]`·실패 원인 안내) 제공"
+                  "수정: `AI 자동 구역 분석`과 Gemini API 판단 호출 시 지원 종료된 옛 모델(`gemini-2.5-flash`)로 404 오류가 나던 문제 수정: 기본 Vision 모델을 최신 활성 모델(`gemini-4-hydrogen`)로 갱신하고, 기존 프로젝트의 옛 모델 자동 전환 및 404 발생 시 무료 `/v1beta/models` 목록에서 호출 가능한 최신 멀티모달 모델을 찾아 1회 자동 재시도하도록 보강",
+                  "개선: `AI 자동 구역 분석`이 공용 `AiConnect` 엔드포인트·추가 헤더와 `thought` 파트 제외를 따르도록 정리하고, 생성되는 층 프롬프트를 접촉 물체 통합 구조에 맞춰 개선"
               ]
 }
