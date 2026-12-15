@@ -1,17 +1,17 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.6",
-    "date":  "2026-12-15T10:59:42+09:00",
+    "version":  "0.2.7",
+    "date":  "2026-12-15T11:08:47+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.6-setup.exe",
-                      "size":  8673670,
-                      "sha256":  "dc01a23f7a3efef5329f70723a97fb74a0e4c47564248791ac99bc5b18ae14dd",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.6/ParallaxStudio-0.2.6-setup.exe"
+                      "name":  "ParallaxStudio-0.2.7-setup.exe",
+                      "size":  8758214,
+                      "sha256":  "d26c1affb7a9b3923bbaa69136eec8dcee29586d23d4297d3eebc1bae969ed37",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.7/ParallaxStudio-0.2.7-setup.exe"
                   }
               ],
-    "signature":  "Umt5UdWe3AxENfvZJjgIPyrv4qPTtq4nomPlHENUdAd75dTJ6SZA9Tb3aw9K5N8KJAa6hT8ZC7QOfvJSjNakAg==",
+    "signature":  "W9ZTvfWkslj5lwmd3l1SVzyNfqyE0OihrE9vXfoy1LuwxMnIA2qi1IMkD1bQ+yR+a48EccEMDhmCH+ET+TyCDw==",
     "notes":  [
-                  "수정: 나노바나나3 2K 이미지 응답(base64 JSON, 10MB 초과)을 수신할 때 HTTP 클라이언트(`ureq`)의 기본 10MB 제한(`response body is larger than request limit: 10485760`)에 걸려 추출이 실패하던 버그 수정 — 모든 이미지 응답 한도를 128MB(일반 JSON 32MB)로 상향하고 인페인트 경로의 `thought` 파트 제외 및 타임아웃(180초) 보강"
+                  "개선: 사내 공용 배포 체계(Ed25519 서명 + SHA-256 검증 + Inno Setup 무인 설치)와 동일한 인앱 자동 업데이트 기능 추가: 실행 시 및 6시간마다 새 버전 자동 확인, 상단 바 버전·알림 버튼, 상단 업데이트 알림 띠(진행률·바뀐 점·자동 저장 후 원클릭 설치·재실행), `앱 정보 · 업데이트` 창(`[업데이트 확인]`·실패 원인 안내) 제공"
               ]
 }
