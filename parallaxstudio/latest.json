@@ -1,21 +1,20 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.11",
-    "date":  "2026-12-15T15:12:46+09:00",
+    "version":  "0.2.12",
+    "date":  "2026-12-15T17:09:16+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.11-setup.exe",
-                      "size":  8797261,
-                      "sha256":  "b01656add732d3e0a1986f599628645d13cb59bea957d585120b5bf56b4c953c",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.11/ParallaxStudio-0.2.11-setup.exe"
+                      "name":  "ParallaxStudio-0.2.12-setup.exe",
+                      "size":  8812305,
+                      "sha256":  "4c193c8ab4ed41de205cc499f17b8dac062a0049390f8cf36d566a2e4f0b6002",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.12/ParallaxStudio-0.2.12-setup.exe"
                   }
               ],
-    "signature":  "rz5//06Kjp2YSHVV+CgWIf1o6jU3+6b8/ye7E4mZplC8RVpdIjsbDulozzHm1trgITxKRjqe14ZLfMErkUt9Bw==",
+    "signature":  "VLecJduUjZDnksOI3ZtugcGUhjIKipTrBifC/TnR06VRIzBjRZrBqLhsTRSYZ2EXuVhb/1MbWiSk3bo6OiRPDg==",
     "notes":  [
-                  "수정: 배경(L1) 추출 시 \"원화 실루엣·선화 유지\" 문구와 검은 윤곽선 깊이맵을 함께 넣어 배경에 캐릭터 외곽선 고스트가 남던 문제 수정 (배경 전용 접두어 분리 및 원화 1장 직접 입력)",
-                  "수정: 배경(L1) 위에 원화 픽셀을 다시 덮어써 캐릭터 그림자·외곽선 이음매를 박제하던 후처리 제거 및 전경(L2~LN) 원화 RGB 덮어쓰기로 앞층 그림자·야자잎 자국이 되살아나던 문제 수정",
-                  "수정: 비표준 비율 원화에 가장자리 줄무늬 패딩을 붙여 전송하면서 발생하던 배경·전경 위치 어긋남 및 수직 경계 문제 수정",
-                  "개선: 반환된 모든 층을 직접 리사이즈 vs 비율 유지 2-후보 + `±16px` 절사 MAE 자동 정합으로 원화 좌표에 정밀 스냅하고 나노바나나3 네이티브 4채널 RGBA를 원형 보존",
-                  "개선: 나노바나나3가 불투명 통그림과 투명 조각을 함께 반환할 때 실제 투명 RGBA PNG를 우선 선별하도록 보강하고, 2K 깊이맵 생성을 Z 깊이 자동 보정용 선택 옵션으로 분리"
+                  "수정: `2. 레이어 다듬기`에서 매 프레임 `cmd /C where`·`codex --version` 서브프로세스를 실행하고, `1. 구역 나누기`에서 매 프레임 DPAPI 복호화·파일 조회를 돌려 입력·조작 전반이 심하게 끊기던 병목 제거 (순수 `PATH` 10초 캐시 + 경량 파일 체크 + UI 3초 캐시)",
+                  "수정: 매 프레임 창 제목(`SetWindowTextW`)을 덮어쓰고 텍스트 입력·정지 상태에서도 60Hz 강제 리페인트를 돌리던 문제 수정 (제목 변경 시만 갱신, 스마트 조건부 리페인트로 타이핑 지연 제거)",
+                  "개선: 렌더링 경로 전면 최적화: `AutoLoop` 엣지 가드 삼각함수 캐시, 3D 틸트 메시 분할 최적화(`24→12`), 3D 패딩 텍스처 `0.125` 버킷 캐시, 프리뷰 GPU 텍스처 `1536px` 최적화(저장·MP4·유니티는 원본 풀해상도 유지), 블러 슬라이더 쓰로틀, 브러시 `EdgeSpans` 지연 계산, Solo 체커보드 GPU 타일 1회 그리기 → 실제 앱 4개 모드 1프레임 평균 **0.19~0.25ms** (60fps VSync 풀고정)",
+                  "개선: 전경 파츠분할·구역 분석 프롬프트에 잎사귀·머리카락·프레임 틈새 사이로 비치는 뒤쪽 물체 조각 완전 제거 규칙 추가"
               ]
 }
