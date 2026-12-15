@@ -1,25 +1,21 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.4",
-    "date":  "2026-12-15T08:35:59+09:00",
+    "version":  "0.2.5",
+    "date":  "2026-12-15T09:55:49+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.4-setup.exe",
-                      "size":  8602308,
-                      "sha256":  "9ab06e01525fdc40a4f6ac9e28e90c19adfef58874a9fbde7e1e38c88025cf64",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.4/ParallaxStudio-0.2.4-setup.exe"
+                      "name":  "ParallaxStudio-0.2.5-setup.exe",
+                      "size":  8667882,
+                      "sha256":  "09f7f09f3ede7b27fd4c013dfff80529fccbe8a19e3e6337b2dd22914b9ebbbe",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.5/ParallaxStudio-0.2.5-setup.exe"
                   }
               ],
-    "signature":  "/+yZwyAoDNf3nJv/STiiU7e9ZVBoGl+wBQ7Ng2o9QeQ5f1C8bpy0UZzwV0OeOXgA+Iiu1RwCpSbL7U3BGx/nBA==",
+    "signature":  "0accUPTBnKWXeI9Tq2lEjzUjElhdcSbT0ACqpdFUtoaXGcYRCYdIVhsIsASN366gn5C24HAV7zjRfx4MovmBDQ==",
     "notes":  [
-                  "개선: 원화 화소를 그대로 보존하고 가려진 영역만 AI로 채우는 범용 레이어 분리 파이프라인 추가: 비율 보존 리사이즈, ±6px 자동 위치 정합, 어두운 단색 바탕 경계 플러드필 키잉(선화 보존), 그림자 인식 원화 화소 잠금, 배경 잔여 조각 정리, 접촉 물체 자동 통합 및 앞 층 아래 자연 연장",
-                  "개선: 판단 AI(Claude CLI · Codex CLI · Gemini API · 로컬 OpenAI 호환 LLM) 연결 및 `\"원화에서 처음부터 다시 나누기\"` 자동 반복 루프 추가, RigForge 공용 AI 등록 규격(`%APPDATA%\\AiConnect\\providers.json`, DPAPI 키 호환)과 미등록 AI 사전 안내 연동",
-                  "개선: 수동 보정 도구 대폭 보강: 올가미·다각형·유사색 영역 선택, 선택한 곳을 특정 층으로 이동, 누락 영역 하이라이트, 흰 바탕·체크무늬 제거, 원본 해상도 `\"원화 경계 스냅 · 조각/구멍 정리(가장자리 다듬기)\"` 추가",
-                  "개선: ComfyUI(선택) → 외부 AI(Codex Astra 6.3 · 나노바나나3 등) → 로컬 폴백 순의 가려진 영역 채우기 및 8종 정밀 품질 게이트(투명·체크무늬·누락·정면 일치·30° 8방향 빈 곳/단색 덩어리/위층 자국/절단선·흩어진 조각·계단 코너·채운 직선 끝·판단 AI 환각 대조) 적용",
-                  "수정: 나노바나나 기본 모델이 옛 `gemini-2.5-flash-image`로 설정돼 있던 문제를 `gemini-nano-banana-3`으로 수정하고, 예전 모델로 생성된 프로젝트를 열 때 안내 표시 추가",
-                  "수정: 투명 화소가 없거나 체크무늬·단색 바탕이 그려진 불량 층이 검사 없이 `ready`로 표시되던 문제와, ComfyUI 미연결 시 로컬 색 번짐을 ComfyUI 완료로 오표시하던 문제 수정",
-                  "수정: 정면(기울기 0°)에서 층마다 다른 배율로 인해 인물이 앞뒤 오브젝트를 가리거나 원화와 어긋나던 문제를 공통 정면 배율 구조로 수정 (스튜디오·MP4·Unity 일치)",
-                  "알려진 점: 일부 복잡한 장면에서 순수 Rust 일괄 합성 시 정면 앱 일치율이 85% 기준에 미세하게(약 0.1%) 미달하거나, 원시 배경 가장자리에 소품이 남아 있으면 30° 끝단 클램프 띠가 보일 수 있습니다.",
-                  "알려진 점: Claude CLI 사용량이 한도에 걸린 경우 판단 AI는 로그인된 Codex CLI나 Gemini API·로컬 LLM으로 자동 전환해 사용해야 합니다."
+                  "개선: 파츠분할을 나노바나나3(`gemini-nano-banana-3`, 2K) 전용·필수로 통일하고, 공식 2K 규격(`imageConfig: 2K`, `thinkingConfig: HIGH`, `thought` 파트 제외)과 원화 화소 100% 잠금·±6px 자동 정합·접촉 물체 자동 통합(앞 층 아래 26px 연장)·원본 해상도 가장자리 다듬기 파이프라인을 GUI 일괄 추출과 원화 재분할 양쪽에 단일 적용",
+                  "개선: RigForge 공용 AI 연결(`%APPDATA%\\AiConnect\\providers.json`)에 등록된 `gemini_api` 키도 스튜디오 DPAPI 키와 함께 자동 인식하도록 통합",
+                  "개선: 배경(`L1`) 최외곽 16px 경계에 전경 인접 소품 조각이 남지 않도록 외곽 정화 처리 추가 (30° 끝단 클램프 띠 완화)",
+                  "수정: 나노바나나3(Gemini API 키)가 미등록 상태일 때 다른 모델·다각형 임시 스냅으로 우회되던 동작을 제거하고, 실행 전 `[못 함]` 표시와 버튼 비활성화·명확한 차단 안내가 나오도록 수정",
+                  "수정: `\"나노바나나3로 원화에서 처음부터 다시 나누기\"` 실행 시 비용 승인 모달을 반드시 거친 뒤 백그라운드 스레드에서 실행되도록 수정 (UI 멈춤 방지)"
               ]
 }
