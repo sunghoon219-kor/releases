@@ -1,18 +1,20 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.8",
-    "date":  "2026-12-15T11:29:14+09:00",
+    "version":  "0.2.9",
+    "date":  "2026-12-15T12:34:37+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.8-setup.exe",
-                      "size":  8754208,
-                      "sha256":  "9d6df8f708ee1beb2945e9c14326585533192e7d85099aeabd6e5279a52e4354",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.8/ParallaxStudio-0.2.8-setup.exe"
+                      "name":  "ParallaxStudio-0.2.9-setup.exe",
+                      "size":  8752018,
+                      "sha256":  "a6861fe33fed40cae6bafca3d7ab201ac0f9d92394432852e6d37f3d7359189b",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.9/ParallaxStudio-0.2.9-setup.exe"
                   }
               ],
-    "signature":  "QGzmUe1u3c5ITpgAfSzi+/4rW5qi8YFuo37M6fduKFHp+3DwdIhRh+N3omruzTymq6D1E9D3zMZBQfzKFuPyCA==",
+    "signature":  "PEk+BA8Qia18rs6/03aineJHOx7b20VSDyeprEXK3OpvArFDJcwmAPgtlxK/MtQKrdCcZkXWQlEpCcsf0reUDw==",
     "notes":  [
-                  "수정: `AI 자동 구역 분석`과 Gemini API 판단 호출 시 지원 종료된 옛 모델(`gemini-2.5-flash`)로 404 오류가 나던 문제 수정: 기본 Vision 모델을 최신 활성 모델(`gemini-4-hydrogen`)로 갱신하고, 기존 프로젝트의 옛 모델 자동 전환 및 404 발생 시 무료 `/v1beta/models` 목록에서 호출 가능한 최신 멀티모달 모델을 찾아 1회 자동 재시도하도록 보강",
-                  "개선: `AI 자동 구역 분석`이 공용 `AiConnect` 엔드포인트·추가 헤더와 `thought` 파트 제외를 따르도록 정리하고, 생성되는 층 프롬프트를 접촉 물체 통합 구조에 맞춰 개선"
+                  "수정: 나노바나나3 파츠분할 시 단색 바탕(`#181C20`)을 강제하고 이진 키잉·가장자리 깎기를 덮어써 원본 `banana3-25d-parallax`의 부드러운 네이티브 4채널 투명 알파(머리카락·속눈썹·빛·꽃잎)가 손상되던 문제 수정: 네이티브 4채널 투명 RGBA 직접 추출과 반투명 알파 원형 보존 복원",
+                  "개선: 나노바나나3 2K 그레이스케일 깊이·볼륨 가이드(`depth_guide.png`, 프로젝트당 1회 캐시) 생성 및 모든 층 추출에 `[원화 + 깊이맵]` 멀티-이미지 동시 입력 추가",
+                  "개선: 깊이맵 밝기 중앙값으로 각 전경 층의 물리 Z 깊이를 자동 산출·보정하는 기능(`깊이맵 기준 Z 보정`) 추가",
+                  "개선: `1. AI 자동 구역 분석`이 고정 4층이나 없는 광선 층 대신 원화에 맞는 동적 3~7개 물리 층과 지울 물체·채울 배경 텍스처를 명시한 상세 프롬프트를 생성하도록 개선하고, 기본 4층 임시 틀 상태 안내 배너 추가"
               ]
 }
