@@ -1,19 +1,27 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.13",
-    "date":  "2026-12-15T17:40:55+09:00",
+    "version":  "0.2.14",
+    "date":  "2026-12-15T23:29:11+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.13-setup.exe",
-                      "size":  8921037,
-                      "sha256":  "13e6921bb34c1a03f61b8bbbbe68adf3694140ec902268b89ff825dbea80c9e0",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.13/ParallaxStudio-0.2.13-setup.exe"
+                      "name":  "ParallaxStudio-0.2.14-setup.exe",
+                      "size":  9171231,
+                      "sha256":  "db60ac512a92d814aaf405b206f91f91a3766995c15cac68a517ec1a14492270",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.14/ParallaxStudio-0.2.14-setup.exe"
                   }
               ],
-    "signature":  "wxTsWwpuqrhTBrwqmmx5GMUIMm8D8Z9zpvlCjuo6i7kAHQt0N53RgAltEt2+DUX0WuUtKR/dhSNT4A4p6/l3Dw==",
+    "signature":  "oUhe5NQ01PySU1AYPWiox9cn2LWgxKf6LpcUcWjLAH2M9X+0PCIQEFRz2aOIcITw2/AjnG6fkdj/KLq5KU6OCg==",
     "notes":  [
-                  "추가: 실제 등록된 판단 AI(Gemini API · Codex CLI · Claude CLI · Gemini CLI · 로컬/외부 OpenAI 호환 LLM)와 나노바나나3(2K)·인페인트 AI(ComfyUI/Codex Astra 6.3)·파티클 시스템을 하나로 연계하는 통합 `AI 연출 지시` 오케스트레이터 구현",
-                  "추가: 우측 하단 `AI 연출 지시` 패널에 `[전체 씬 / 선택 층]` 대상 범위 토글, 연결 AI·NB3 상태 뱃지, 비동기 실행 및 적용 내역 피드백 카드 추가 (무료 연출은 즉시 적용·`Ctrl+Z` 지원, NB3 층 추가·재추출·재분할은 비용 승인 창 자동 연계)",
-                  "수정: 기존에 6개 키워드 `if`문만 돌던 가짜 `AI 한 줄 연출 지시` 더미 코드를 완전히 제거하고, 등록된 판단 AI가 없을 때는 거짓 동작 없이 등록 안내를 표시하도록 개선"
+                  "추가: 분할·연출 직후 스스로 결함을 보고 고치는 폐쇄 루프 **검수 반복(Review Loop v2)** 기능 구현 (`studio/src/review_loop.rs`, 채점표 문서 `docs/review-loop-rubric.md`)",
+                  "추가: 라운드별 **고해상도 분할 시트 4장**(모든 칸 짧은 변 `\u003e= 512px`):",
+                  "추가: **정면 원화 차이 원인 분해(`FrontDiffDiagnostics`)**: `±4px`/`±2%` 전역 정렬, 줌·블러 영향, 층별 원화 치환 기여도를 자동 분해해 **다시 그려진 층(`redrawn_layers`)**을 별도 표시하고 원화 기반 층(`MAE \u003c= 8.0`)과 기준을 분리",
+                  "추가: **2.5D 판단 AI 채점표(JSON 스키마)**: 4장 시트를 동시에 전달해 6개 항목을 전체 칸 및 확대 칸(`Z1..Z6`) 좌표 근거로 채점하고 치명 결함 상한(59점) 적용, 추천 행동을 `CopilotAction`으로 변환",
+                  "추가: **퇴행 자동 되돌림(Rollback)** 및 **유료 호출 자동 실행 차단**: 행동 적용 직후 기계 검사가 나빠지면 즉시 이전 판으로 복원하며, 무료 보정 후에도 남는 원판 어긋남·유료 제안은 **남은 결함 — 유료 다시 나누기 필요(층·좌표·예상 비용)** 섹션과 승인 대기 목록으로 분리",
+                  "추가: 스튜디오 우측 패널 **검수 반복** 버튼·라운드 조절·결과 뷰어(4장 시트 탭·원인별 MAE·되돌림·남은 유료 결함·승인 실행) 및 헤드리스 CLI(`--review-loop`), 자가 점검 23번 항목 추가",
+                  "추가: 무료 로컬 고칠 행동 **원화 맞춤 보정(`align_layer_to_original`)** 및 **기대 정면 블러 기준 · 기울임 잔상 가드** 구현 (`studio/src/layer_ops.rs`, `studio/src/copilot.rs`, `studio/src/review_loop.rs`, 자가 점검 24번)",
+                  "추가: 정면 최전면 가시 영역만 원화 화소 기준으로 보정하고, 앞층 뒤 가려진 영역은 나노바나나3 인페인트를 100% 보존",
+                  "추가: **(가) 세부 재작화 보정** · **(나) 아래층 과다 피복 걷어내기** · **(다) 경계 누락 복구** 및 **아래층 우선 걷기 + 3단계 수렴(Stage 8A→8B 작은 섬 정리 `N=200px`·머리카락 가닥 예외→8C 비승격 최종 정면 잠금)**으로 정면 1px 이음새와 `±30°` 기울임 이중 잔상·부스러기를 동시 제거",
+                  "추가: **블러 층 기대 정면(Expected Front) 기준**: 블러(`blur_sigma \u003e 0.15`)가 걸린 층이 있을 때 `blur(orig)` 대신 정면 가시 화소를 원화로 치환해 실제 블러·합성 순서로 렌더한 기대 정면과 비교해 복원 오류(`16×16` 블록·`ΔE\u003e2`·가는 선·`p99`·확대 칸)만 판정하고, 순수 연출(블러) 차이는 별도 표로 분리 집계(점수·퇴행 제외)",
+                  "추가: **`±30°` 실제 노출 중복 가드**: 4방향 극단 기울임 역투영으로 위층이 옮겨 가 아래층 사본이 실제로 드러나는 중복 화소(`duplicate_exposed_px`·중간층 `duplicate_exposed_midground_px`)와 가려진 내부 중복(`duplicate_hidden_px`)을 분리하고, 실제 노출 중복과 작은 섬(`tilt_island_count`)만 퇴행 가드에 적용"
               ]
 }
