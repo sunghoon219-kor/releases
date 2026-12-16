@@ -1,33 +1,33 @@
 {
     "name":  "ClaudeBook",
-    "version":  "0.22.29",
-    "date":  "2026-12-14T14:17:21+09:00",
+    "version":  "0.22.30",
+    "date":  "2026-12-16T13:34:35+09:00",
     "files":  [
                   {
-                      "name":  "ClaudeBook-0.22.29-setup.exe",
-                      "size":  13918626,
-                      "sha256":  "0fc0cb880f3be31af9b3512272b9677a36d2ddfb13a70dc123bf7a2f1d45f939",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-0.22.29-setup.exe"
+                      "name":  "ClaudeBook-0.22.30-setup.exe",
+                      "size":  13924887,
+                      "sha256":  "e27c5b410f3b7915184f4f1b4d9a4295f313120cda53cc5c1f538ea8a627b6c4",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.30/ClaudeBook-0.22.30-setup.exe"
                   },
                   {
-                      "name":  "ClaudeBook-0.22.29.apk",
+                      "name":  "ClaudeBook-0.22.30.apk",
                       "size":  62726,
-                      "sha256":  "f2d24e9429fc7ed21c8cf49db9deedcbc5f7581dd96795fe7c4396a1870052fb",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-0.22.29.apk"
+                      "sha256":  "94f9e15911b99dd097a497867e90c75808068a1cbf8a46409f1d5de5a6f66e85",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.30/ClaudeBook-0.22.30.apk"
                   },
                   {
-                      "name":  "ClaudeBook-guide-0.22.29.html",
+                      "name":  "ClaudeBook-guide-0.22.30.html",
                       "size":  2491022,
-                      "sha256":  "3ca236fb1723797155858476d7e3e70bfa86de0536cbfa26dde9c79976b18645",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.29/ClaudeBook-guide-0.22.29.html"
+                      "sha256":  "7bf9cf01017e654c42536c87cbedff3540cfd8cd9bd23a144ecaf6bc9309e366",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/claudebook-v0.22.30/ClaudeBook-guide-0.22.30.html"
                   }
               ],
-    "signature":  "A4sg1gTVnuE/AtFVSmESC/mk4OSi0M0HHlBLzpKaoWSFldliMHZcxyvyNo3jNRnDp8JOkSJhd/oF0q0HL577Bg==",
+    "signature":  "oU3XSGHAFy563jvFfwf5RzFcbrQ6YNxg1s6ZdTm5sldrJhyvGTZsy3JncELB6HBrq+NKbC5wsUN1i9H9sx6mBQ==",
     "notes":  [
-                  "수정: Gemini 대화: 자동(Auto)인데도 푸시·배포 같은 명령마다 확인 카드가 뜨던 것을 고쳤어요. 이제 묻지 않고 바로 실행해요. Antigravity가 보안 경고를 붙인 것과 사용자가 정한 묻기 규칙은 계속 물어요",
-                  "수정: Gemini 대화: 떠 있는 대화에서 모드를 \"확인 건너뛰기\"로 바꿔도 계속 묻던 것을 고쳤어요. 어느 모드로 바꾸든 바로 적용되고, 열려 있던 확인 카드도 새 모드대로 처리돼요",
-                  "수정: Gemini 대화: \"허용 목록만\"을 고르면 거꾸로 전부 허용되던 것을 고쳤어요. 이제 묻지 않고 거절해요",
-                  "개선: 설정에 \"Gemini 자동 모드는 묻지 않기\"가 생겼어요 (처음부터 켜져 있어요). 끄면 예전처럼 물어요. 한 대화만 계속 묻게 하려면 그 대화의 모드를 \"물어보기\"로 바꾸세요",
-                  "개선: Gemini 확인 카드: 왜 물었는지 한 줄과 \"앞으로 묻지 않기\"가 나와요"
+                  "수정: 사무실: 컨텍스트 단추와 \"컨텍스트가 N% 찼어요\" 기록 요청이 서로 다른 %를 말하던 것을 고쳤어요 (단추 35%인 사람에게 \"95% 찼어요\"가 가던 것). 이제 둘이 같은 값을 쓰고, 창과 요약 기준은 claude가 알려 준 것을 따라요",
+                  "수정: 사무실: 실제 컨텍스트 창이 100만보다 작은 계정에서 단추가 실제보다 낮게 보이던 것을 고쳤어요",
+                  "수정: 사무실: Haiku 5.5를 창 20만으로 잘못 알아 14만 토큰에서 요약시키던 것을 고쳤어요 (실제 창 100만)",
+                  "개선: 기록 요청 글이 자리 단추와 같은 숫자로, 언제 요약되는지도 함께 말해요 (예: \"컨텍스트가 60% 찼어요 (70%에서 자동으로 요약돼요)\")",
+                  "개선: 계정의 실제 컨텍스트 창을 배워 두고, 다음부터 그 창의 70%에서 요약해요"
               ]
 }
