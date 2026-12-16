@@ -1,19 +1,25 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.17",
-    "date":  "2026-12-16T15:48:18+09:00",
+    "version":  "0.2.18",
+    "date":  "2026-12-16T19:13:51+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.17-setup.exe",
-                      "size":  9360829,
-                      "sha256":  "6b2ca961fa4bdb7de1694bb6878021dc914e04e43f65b1cbc4d9463e45ca028e",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.17/ParallaxStudio-0.2.17-setup.exe"
+                      "name":  "ParallaxStudio-0.2.18-setup.exe",
+                      "size":  9530061,
+                      "sha256":  "0cd68e971f3efea80f7b19fb70315fe846e0a10e8c74c4a130369e90df3a5711",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.18/ParallaxStudio-0.2.18-setup.exe"
                   }
               ],
-    "signature":  "bH+h/ExS58BvAJIdHDWtKwT2MnnjZkngrhh/v7aOhkdlAV5hn5CgFuGVP08KgKOBHKh0Dmb9fRlzGaMEfkoKCA==",
+    "signature":  "5EFIcd+dxc9GzFJZdNDbAE5CbMCl+xbubKXolhzwAAQdxOjhy5yvYXshsY9ERZzZOQxuPo3xkxMmxVYfkhE4Aw==",
     "notes":  [
-                  "수정: **윤슬·물결 거품 1배 시인성 균형 조정**: `0.2.16`에서 흰 막을 제거한 뒤 효과가 너무 약해(`α\u003e0.3` 0.04~0.21%) 실제 재생 크기(1배)에서 거의 보이지 않던 문제를 수정했습니다. 물결 거품(`wave_foam`)은 가는 곡선 거품 마루 실선(`2.2~2.8px`) + 미세 물보라 6개 아래에 은은한 청록 대비 밑선(`α≤0.24`)과 알파-스크린 혼합(`0.65 alpha + 0.35 screen`)을 적용해 원화 수면 물빛(≥94% 보존)을 덮지 않으면서 1배에서도 물결 움직임이 또렷이 읽히며, 윤슬(`water_glint`)도 1배에서 반짝임의 켜짐·꺼짐이 명확히 보이도록 스튜디오 프리뷰와 60fps MP4 출력을 동기화했습니다(`rim=0.0000`, 비거품 수면 `ΔE ≤ 0.095`).",
-                  "개선: **우측 패널 파티클 세기 3단계(`약 / 중 / 강`) 및 `효과 세기` 슬라이더**: 우측 패널의 각 파티클 카드 최상단에 **`세기: 약(0.90) / 중(1.50, 기본) / 강(2.10)`** 단추와 **`효과 세기`** 연속 슬라이더(`0.50~2.80`)를 배치해 사용자가 바로 강도를 바꿀 수 있게 했고, AI 연출 기본값도 `중(1.50)`으로 통일했습니다.",
-                  "개선: **자가 점검 #29 프레임별 거품 단독 게이트 강화**: 4개 시각(`0.5·1.8·3.2·4.7초`) 각각의 거품 단독 `α \u003e 0.30` 비율이 `[1.5%, 12.0%]` 안에 드는지 검사하도록 고치고, `v3` 저시인성 회귀 탈락 검증(`0.03% \u003c 1.5%`)과 `약 \u003c 중 \u003c 강 ≤ 12.0%` 단조 증가 검증을 추가했습니다."
+                  "추가: **RigForge 원클릭 자동 리깅 및 2.5D·MP4·유니티 자동 반영 (`studio/src/rigforge_bridge.rs`)**:",
+                  "추가: 설치된 RigForge(`rigforge.exe`, `rf.exe`, `illust_pipeline.py`)를 레지스트리·설치 폴더·`PATH`에서 자동 감지하고 공개 CLI 버전(`rf \u003e= 0.1.15`)을 확인합니다.",
+                  "추가: 분리된 캐릭터 층(`L3.png`)을 숨김 콘솔·Windows Job Object(`■ 중지` 시 자식 프로세스 일괄 정리)·DPAPI 키 자식 프로세스 한정 주입·기본 `$0` 예산(`--budget 0`)으로 백그라운드 실행하며, 유료 단계 진입 전 예상 비용 승인 창과 `↻ 이어하기 (--resume)`를 제공합니다.",
+                  "추가: 완성된 `.rfb`에서 투명 애니메이션 프레임을 자동 추출해 2.5D 기울기·자동 루프 프리뷰(프레임 0 기준 스케일 고정), 60fps MP4 스트리밍 출력(`scripts/render_25d_parallax.py`), 유니티 번들(`.p25d/rigforge/L{n}/` + `rigforge_manifest.json`)에 자동 반영하고 `[RigForge로 바로 열기]`로 편집을 이어갈 수 있습니다.",
+                  "추가: **관문 중단 시 대체 AI 재시도 단추 (`[이 단계만 \u003c공급자 이름\u003e로 다시]`)**: 파이프라인이 품질 관문에서 멈추며 다른 AI를 제안(`alternatives` / `state.json`)하면 모달에 해당 단계만 대체 공급자로 다시 돌리는 단추(`--resume … --provider \u003c단계\u003e=\u003cID\u003e --budget \u003c승인 한도\u003e`)를 표시합니다(유료 공급자는 비용 승인 창을 먼저 거침).",
+                  "추가: **AI 대화 · RigForge 폐쇄 루프 수정 연동**: AI 대화 및 RigForge 모달에서 `rf director measure`, `rf director run`, `rf physics-chain --replace --check`, 클립 전환, 직전 `.rfb` 백업(`.prev`) 되돌리기를 호출하고 결과를 AI 대화 타임라인·2.5D 프리뷰·MP4·유니티에 자동 반영합니다.",
+                  "수정 · 안전 가드: **다른 캐릭터 덮어쓰기 방지 가드**: 추출된 `.rfb`의 정지 자세(0번 프레임)와 대상 층 그림(`L{n}.png`)의 윤곽 일치(IoU ≥ 45%)·겹침 색 차(MAE ≤ 48/255)를 비교해 다른 캐릭터로 판단되면 스테이징 폴더에 격리하고 경고 확인 창(`\"층 그림과 다른 캐릭터로 보입니다\"`)에서 사용자가 직접 승인하기 전까지 기존 층을 덮어쓰지 않습니다.",
+                  "수정 · 안전 가드: **Director 중재자 비용·서버 보호 가드**: AI 대화에서 오는 `rig_forge_director_fix`는 항상 무료 `rule` 중재자로만 실행하며, 화면에서 사용자가 직접 `claude`를 고를 때만 `\"로컬 Claude CLI를 최대 N번 부릅니다(구독 사용량 소모)\"` 확인을 거쳐 실행합니다. `ollama`는 실행 전 `http://localhost:11434` 연결을 먼저 확인해 미연결 시 안내만 띄우고 실행하지 않습니다.",
+                  "수정 · 안전 가드: **자가 점검 30개 항목 확장 (`#30`)**: RigForge 공개 CLI 버전 확인·Job Object 중지·`$0` 승인 대기·`--resume`·유니티 `.p25d` 번들·AI 수정/되돌리기·다른 캐릭터 차단·Director 중재자 차단 3종·대체 공급자 재시도 UI/인자 전달 검증을 추가했습니다."
               ]
 }
