@@ -1,18 +1,19 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.19",
-    "date":  "2026-12-16T19:34:32+09:00",
+    "version":  "0.2.20",
+    "date":  "2026-12-17T20:27:18+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.19-setup.exe",
-                      "size":  9548677,
-                      "sha256":  "4eda7b292d2eb4b0b54e9af94f9ba021bed8cfe7403d4dd206e840f8a0d6c603",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.19/ParallaxStudio-0.2.19-setup.exe"
+                      "name":  "ParallaxStudio-0.2.20-setup.exe",
+                      "size":  9551363,
+                      "sha256":  "c3ec94983b575c43b8b71ac0aa2520ff67a0e8c416f750bcb9058d67cabdd821",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.20/ParallaxStudio-0.2.20-setup.exe"
                   }
               ],
-    "signature":  "cjyLZhvJRKM0GgKvKSW5qmfel4wLNzH+RoVqgKx0YLkXzDlQsn2CdKM6aw6m48k1gfjfVpFUHDf+doJ5SAJrDQ==",
+    "signature":  "TW7Ul34ReXEy2scZOvGKdTPxP3mtgIWx86FEmnp++wp0mvEgtDyQbu2VlbQA/7k4amcNSrmN75B49elI3szWDw==",
     "notes":  [
-                  "수정: **RigForge 자동 리깅 `ModuleNotFoundError: No module named \u0027cv2\u0027` 오류 수정**: 스튜디오가 RigForge 전용 파이썬의 버전별 하위 폴더(`%LOCALAPPDATA%\\RigForge\\ai-runtime\\\u003c버전\u003e\\python.exe`)를 찾지 못해 `cv2`가 없는 시스템 파이썬을 실행하던 문제와, 실행 전 필수 라이브러리(`cv2·numpy·Pillow·scipy·psd-tools`) 누락 점검이 빠져 있던 문제를 수정했습니다.",
-                  "개선: **RigForge 파이썬 환경 자동 감지 및 원클릭 설치 (`rf ai setup`)**: RigForge 공개 CLI(`rf ai setup status --json`)로 전용 파이썬과 누락 라이브러리를 실행 전에 확인하고, 누락이 있으면 `RigForge 자동 리깅` 창에 **`[필수 파이썬 묶음 받기 (약 116MB · 무료)]`** 단추(`rf ai setup install --yes`, 시스템 파이썬 무변경)를 표시해 클릭 한 번으로 자동 설치·준비되도록 개선했습니다. 자가 점검 `#30`에 `cv2` 누락 감지 및 원클릭 설치 검증(`PyRuntimeSetup:cv2-\u003eReady=OK`)을 추가했습니다."
+                  "수정: **RigForge 7단계 `ffmpeg, ffprobe` 불필요 차단 제거 (`--until 6`)**: ParallaxStudio는 6단계의 `.rfb` 리그 결과만 사용해 자체 2.5D 프리뷰·60fps MP4로 반영하므로, 불필요하게 7단계(RigForge 단독 영상 묶음)까지 요구해 `ffmpeg`/`ffprobe` 미설치 PC에서 중단되던 문제를 `--until 6` 호출로 수정했습니다.",
+                  "수정: **RigForge 3·4단계 AI 미등록 오류 수정 (공용 AI 연결 자동 동기화)**: ParallaxStudio에 이미 저장된 Gemini API 키(DPAPI)와 로그인된 Codex CLI가 RigForge 공용 설정(`%APPDATA%\\AiConnect\\providers.json`)에 등록되지 않아 실행 전에 막히던 문제를 고쳐, 키 저장 시·RigForge 창 열기·실행 직전에 자동 동기화되도록 했습니다(비밀 키 평문은 기록하지 않고 암호화 파일 이름만 연결).",
+                  "개선: **RigForge 모달 AI 연결 상태 표시 및 바로가기**: 연결된 AI 공급자 목록을 상태 카드에 바로 표시하고, 아직 등록된 AI가 없을 때 모달 안에서 즉시 `[API 키 설정 열기]` 단추로 이동할 수 있게 했으며, 자가 점검 `#30`에 `--until 6` 및 공용 AI 동기화 검증(`Until6+AiSync=OK`)을 추가했습니다."
               ]
 }
