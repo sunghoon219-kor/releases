@@ -1,20 +1,19 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.2.21",
-    "date":  "2026-12-17T21:20:55+09:00",
+    "version":  "0.2.22",
+    "date":  "2026-12-17T21:38:41+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.2.21-setup.exe",
-                      "size":  9581925,
-                      "sha256":  "d69ff072f67e75554ab1d56fb99dac7be61749ea64dd1ed3065979b64972c451",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.21/ParallaxStudio-0.2.21-setup.exe"
+                      "name":  "ParallaxStudio-0.2.22-setup.exe",
+                      "size":  9597601,
+                      "sha256":  "97ca0fd6da8ccdbb7a23f3ba69a76de7c18273197aa54650e6ddde66032369db",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.2.22/ParallaxStudio-0.2.22-setup.exe"
                   }
               ],
-    "signature":  "KLp79IQQO5dNqlXM81+74bMs4B5Gp8B9ermZnHXoO3K2FeOy7cI0vQ291Kds30z0SAWFPU934gQeccg35uY0AQ==",
+    "signature":  "v5j4zZHVrYiOflmr0znhpVVKs57nkq3pa8aLkeYHUIh2NLb1aWe7x96/aoRNn+xpcymlK5lDh3m3h2wgusfbBA==",
     "notes":  [
-                  "수정: **RigForge 유료 승인 단추 무한 반복 버그 수정 (`hold` 여유 보류 한도 반영)**: RigForge가 유료 단계 진입 시 실제 예상 비용(`$0.2502`)이 아니라 여유 보류 상한(`hold`, `$0.4626`) 이상을 요구하는데도 스튜디오가 예상 비용 기준(`$0.31`)만 제시해 승인 단추를 눌러도 진행되지 않던 문제를 해결했습니다. 이제 `spent + max(estimate, hold) + $0.02`로 한 번에 통과하는 한도를 제시하고, 여유 보류 한도의 이유와 실제 청구 예상액을 쉬운 한국어로 안내합니다.",
-                  "개선: **RigForge 예산·한도 설정 단일화 및 월간 기록 안내**: `RigForge 자동 리깅` 창 상단에 단일 `[예산 · 한도 관리]` 카드를 상시 배치해 누적 사용액·남은 한도·숫자 직접 입력 칸(`$`)·프리셋(`무료만 / $0.50 / $1.00 / $2.00 / $5.00`)을 한 곳에서 제어하도록 통합했습니다. 승인 카드의 중복 한도 선택을 없애 `[승인하고 계속]`·`[무료 AI로 다시]`·`[멈춤]`만 두고, 이 PC 스튜디오 작업 폴더의 이번 달 사용 합계와 계정 전체 청구 확인 안내(Google AI Studio)를 함께 표시합니다.",
-                  "개선: **호출 유료 AI·단계별 처리 표 일치 및 1줄 상태 요약**: 승인 카드와 3~6단계 처리·비용 표 모두에 호출할 유료 AI, 모델명, 장수, 장당 가격, 예상 합계를 일치시켜 표시하고, 표 위에 1줄 상태 요약(어디서·왜 멈췄는지·다음 행동)과 미확정 요청 정리(`--settle`)·`[실행기록.md]`·`[실행 폴더]` 바로가기를 제공합니다.",
-                  "개선: **자가 점검 `#30` 7가지 상태 UI 검증 추가**: 시작 전·무료 진행·유료 승인 대기·승인 후 진행·한도 초과 멈춤·실패(무료 대안 AI)·완료(`.rfb` 연결) 7개 상태 UI 검증(`LedgerSnap+Settle=OK, 7StatesUI=OK`)을 추가했습니다."
+                  "개선: **RigForge 단계별 실제 AI 실행 순서 처음부터 표시 (`rf ai check --json`)**: 3~6단계 표의 `담당 / 다음에 부를 AI (실행 순서)` 칸에 RigForge 공개 CLI에서 읽은 실제 실행 순서(예: 3단계 `① Codex CLI(무료) → ② 로컬 ComfyUI(무료) → ③ Gemini 나노바나나3(유료·승인 필요)`, 4단계 `① Gemini 나노바나나3(유료·승인 필요) → ② Codex CLI(무료)`)를 처음부터 보여 줍니다. 실행 중·승인 대기 AI는 강조하고, 품질 관문을 넘지 못한 AI는 흐리게 `(품질 미달)` 사유와 함께 표시하며, 순서를 읽을 수 없으면 지어내지 않고 `RigForge가 실행 때 정함`으로 표기합니다.",
+                  "개선: **유료 승인 카드 1줄 요약에 유료 전환 이유 명시**: 무료 AI에서 유료 AI로 넘어온 이유(예: `무료 AI 2개(Codex CLI · 로컬 ComfyUI)가 좌우 기준 품질 관문을 넘지 못해`, 또는 `4단계 기본 1순위 유료 AI(Gemini 나노바나나3) 호출에 남은 한도($0.24)가 부족함`)를 승인 카드 첫 줄에 바로 설명합니다.",
+                  "개선: **자가 점검 `#30` 실행 순서 일관성·폴백 검증 확장**: 1→7 전체 수명주기 동안 단계별 AI 순서·한도·사용액 일관성과 순서 미조회 시 정직 표기(`7StatesUI+RouteChain+Fallback=OK`)를 검증합니다."
               ]
 }
