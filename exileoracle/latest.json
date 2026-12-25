@@ -1,0 +1,24 @@
+{
+    "name":  "ExileOracle",
+    "version":  "0.2.2",
+    "date":  "2026-12-25T10:34:42+09:00",
+    "files":  [
+                  {
+                      "name":  "ExileOracle-0.2.2-setup.exe",
+                      "size":  4597670,
+                      "sha256":  "2b00bcc40caee4a3300ffbffd32f19bf1125eaf260beb18fa8105b89004d00a6",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/exileoracle-v0.2.2/ExileOracle-0.2.2-setup.exe"
+                  }
+              ],
+    "signature":  "QPD2z2xDOA4YJUUYiuRXUrT7WPEkqUMoLSz0oRbnedQH0rnJhU3Ia7wuOKqnDMflbCjONlDA1N9jM0mycBAbBw==",
+    "notes":  [
+                  "수정: Spark 답에서 한글 한 글자가 가끔 깨질 수 있던 것을 고쳤습니다.",
+                  "수정: 앞에서 나눈 이야기를 Gemini가 두 번 전까지만 기억하던 것을 네 번 전까지로 맞췄습니다.",
+                  "개선: 첫 공개판입니다. 설치 파일로 깔고, 새 버전이 나오면 앱에서 [업데이트]를 눌러 바로 올릴 수 있습니다.",
+                  "개선: AI에 Claude를 붙였습니다. 이 PC에 로그인된 Claude Code를 그대로 쓰고, 모르는 것은 웹에서 찾아 답합니다.",
+                  "개선: AI 탭 맨 위에서 모델과 생각 단계(에포트)를 드롭다운으로 고릅니다. Claude·DGX Spark·Gemini의 모델 목록을 직접 받아 보여 줍니다.",
+                  "개선: 아이템 AI 평가(Alt+Shift+C)도 고른 모델로 답합니다.",
+                  "개선: 답을 받는 중에 멈출 수 있고, 생각하는 중인지 웹에서 찾는 중인지 보입니다.",
+                  "개선: Claude를 골랐다면 DGX Spark에 닿지 않는 곳에서도 길 안내가 지도의 입구 이름을 읽습니다."
+              ]
+}
