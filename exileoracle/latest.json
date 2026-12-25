@@ -1,17 +1,20 @@
 {
     "name":  "ExileOracle",
-    "version":  "0.2.4",
-    "date":  "2026-12-25T13:10:42+09:00",
+    "version":  "0.2.5",
+    "date":  "2026-12-25T15:34:26+09:00",
     "files":  [
                   {
-                      "name":  "ExileOracle-0.2.4-setup.exe",
-                      "size":  4598221,
-                      "sha256":  "a30e5f7d4fb761d50570f914aa1e9a8957fb411bae2f98c49127a063bb7bbc74",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/exileoracle-v0.2.4/ExileOracle-0.2.4-setup.exe"
+                      "name":  "ExileOracle-0.2.5-setup.exe",
+                      "size":  4605964,
+                      "sha256":  "0e0f27419b98464dbfdffa6a2375c9ed989c0b73c3af463a61a1f63c67bc7a67",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/exileoracle-v0.2.5/ExileOracle-0.2.5-setup.exe"
                   }
               ],
-    "signature":  "YsIdChmY14VOl5QAm/NFQvpAdimNkbS2OaSX3AdXSXVLdpSpRqSQnTt5u2Uzb+9UGmrO1AAlOPfhe+y0MF/lCQ==",
+    "signature":  "ca1WSXSRq7SRMhpC0YqDASNgw5ojDDsRz3fnfZUwANgzgm/KZKryHaTkpRLK++a7/OaYu/htmUNg9QyRiKHsDA==",
     "notes":  [
-                  "수정: 설치 폴더로 Program Files처럼 관리자 권한이 필요한 곳을 고르면 \"액세스가 거부되었습니다\" 오류로 설치가 안 되던 것을 고쳤습니다. 이제 이유를 알리고 권한 없이 쓸 수 있는 폴더로 바꿔 줍니다."
+                  "수정: 길 안내가 지도에 보이는 입구를 두고 반대쪽으로 보내던 것을 고쳤습니다. 큰 화면(3840×1600 등)에서는 입구 표시가 커서 하나도 못 찾고 있었습니다.",
+                  "수정: 흙바닥 위의 연보라 벽선을 \"안 가 본 길\"로 잘못 짚던 것을 고쳤습니다.",
+                  "개선: 밝은 모래밭과 붉은 바닥에서도 안 가 본 경계와 내 위치를 읽습니다.",
+                  "개선: 입구 표시가 보이면 이름부터 읽고 방향을 알려 줍니다. 작은 지도 그림에 입구를 주황 고리로 표시합니다."
               ]
 }
