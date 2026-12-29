@@ -1,21 +1,18 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.5.2",
-    "date":  "2026-12-29T18:46:54+09:00",
+    "version":  "0.5.3",
+    "date":  "2026-12-29T20:57:30+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.5.2-setup.exe",
-                      "size":  10679750,
-                      "sha256":  "7dcc4f965eb8d5f171019af86d511e883b56dffaffc685ef1fdafcfde7a2d989",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.5.2/ParallaxStudio-0.5.2-setup.exe"
+                      "name":  "ParallaxStudio-0.5.3-setup.exe",
+                      "size":  10697106,
+                      "sha256":  "8c7e5781226df89776f9c835975fc7ec257cb3fb07148502e601c3a0410d5bc2",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.5.3/ParallaxStudio-0.5.3-setup.exe"
                   }
               ],
-    "signature":  "gf9ZL/fCPBzsQZSRuuGSybRkL+VmH0+u0B2pLS9OtZtkjv/c6wJu/fE3OG9wbb9GWeMzGfBcYzrbDEMuEwnPAQ==",
+    "signature":  "ReW0Sz9xg6yppjzJPeA3v3ZsuFEnpZFNuT0gdd3nYVTuok3pCyuilN3I2xZ4onSW+dMSw1qiUVh56ED5FSX3Ag==",
     "notes":  [
-                  "개선: **연결됐는지 한눈에 보입니다**: 위쪽 [판단 AI]가 [AI 연결]로 바뀌었습니다. 창을 열면 판단 AI, ComfyUI, 빈 곳 채우기 셋을 스스로 확인해 \"연결됨\", \"연결 안 됨\", \"쓰지 않음\"으로 보이고, 안 되면 까닭과 할 일을 적어 줍니다. 전에는 프로그램이 깔려 있는지만 봐서, 모델 이름이 틀리거나 로그인이 풀려도 알 수 없었습니다.",
-                  "개선: Claude와 Codex는 고른 모델에게 한마디 물어 확인합니다. 답마다 돈이 드는 곳(Gemini API, 바깥 API)은 모델 목록만 봐서 돈이 들지 않습니다.",
-                  "개선: 고른 방법과 상관없는 칸은 보이지 않습니다. 자주 쓰지 않는 값은 [자세한 값]에 모았습니다.",
-                  "개선: **ComfyUI 없이 쓰기**: [ComfyUI 사용]을 끄면 앱이 어디서도 찾지 않습니다. 주소는 남아 있어 다시 켜면 그대로 씁니다. 없으면 무료 [자동 완성]은 움직이지 않는 그림 한 장이 되고, 유료 [최고 품질]은 캐릭터는 움직이지만 배경은 멈춰 있습니다. 창과 [자동 완성]에도 미리 나옵니다. 적어 둔 주소에 닿지 않을 때도 시작하기 전에 알려 줍니다.",
-                  "개선: **Claude 모델 이름**: \"opus 5.6\"처럼 적어도 알아듣습니다."
+                  "수정: **캐릭터를 나누다 \"그림 AI가 그려 주지 않은 부위가 있어 멈췄습니다\"로 막히던 것**: 그림 AI가 가끔 그림 없이 빈 답을 보냅니다. 그러면 [이어하기]를 눌러도 그 빈 답을 다시 읽고 같은 자리에서 멈췄고, 빠져나가려면 값을 낸 그림까지 모두 버리고 새로 받아야 했습니다. 이제 앱이 허락한 한도 안에서 그 부위부터 한 번 더 받습니다. 그래도 오지 않으면 [(부위)부터 이어서 받기]로 이어 갑니다. 이미 받은 그림은 그대로 씁니다. [자동 완성]의 유료 리깅도 같습니다.",
+                  "수정: 그림의 내용 때문에 거절된 부위는 다시 부르지 않습니다."
               ]
 }
