@@ -1,18 +1,23 @@
 {
     "name":  "ParallaxStudio",
-    "version":  "0.5.3",
-    "date":  "2026-12-29T20:57:30+09:00",
+    "version":  "0.5.4",
+    "date":  "2026-12-30T12:11:39+09:00",
     "files":  [
                   {
-                      "name":  "ParallaxStudio-0.5.3-setup.exe",
-                      "size":  10697106,
-                      "sha256":  "8c7e5781226df89776f9c835975fc7ec257cb3fb07148502e601c3a0410d5bc2",
-                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.5.3/ParallaxStudio-0.5.3-setup.exe"
+                      "name":  "ParallaxStudio-0.5.4-setup.exe",
+                      "size":  10704974,
+                      "sha256":  "3095f666e4aa9058e6fe593e7225f3bf0e84aaef36a5961bf441fd1cac6e81f0",
+                      "url":  "https://github.com/sunghoon219-kor/releases/releases/download/parallaxstudio-v0.5.4/ParallaxStudio-0.5.4-setup.exe"
                   }
               ],
-    "signature":  "ReW0Sz9xg6yppjzJPeA3v3ZsuFEnpZFNuT0gdd3nYVTuok3pCyuilN3I2xZ4onSW+dMSw1qiUVh56ED5FSX3Ag==",
+    "signature":  "YVtUNH1SP2ehbl82Uo0oQiLcAPgvEvvHykYOxNYRDlATuLMdnZqB418Oho5j+WtpK6hGlFapCOfb/sep5G0ECw==",
     "notes":  [
-                  "수정: **캐릭터를 나누다 \"그림 AI가 그려 주지 않은 부위가 있어 멈췄습니다\"로 막히던 것**: 그림 AI가 가끔 그림 없이 빈 답을 보냅니다. 그러면 [이어하기]를 눌러도 그 빈 답을 다시 읽고 같은 자리에서 멈췄고, 빠져나가려면 값을 낸 그림까지 모두 버리고 새로 받아야 했습니다. 이제 앱이 허락한 한도 안에서 그 부위부터 한 번 더 받습니다. 그래도 오지 않으면 [(부위)부터 이어서 받기]로 이어 갑니다. 이미 받은 그림은 그대로 씁니다. [자동 완성]의 유료 리깅도 같습니다.",
-                  "수정: 그림의 내용 때문에 거절된 부위는 다시 부르지 않습니다."
+                  "개선: **리깅이 움직임을 고정했으면 말합니다**: 전에는 고개와 숨이 고정된 리그도 \"완료\"라고만 나왔습니다. 이제 리깅 창과 [자동 완성]의 끝말, 명령줄 결과에 무엇이 고정됐거나 줄었는지와 까닭, 풀 방법을 적습니다. RigForge가 남긴 기록에 있는 까닭만 적습니다. 고개가 고정된 리그라도 [요청]으로 머리카락은 움직일 수 있다는 것도 알려 줍니다.",
+                  "개선: **시작하기 전에 알립니다**: 캐릭터가 그림 끝에서 잘려 있는데 ComfyUI에 연결돼 있지 않으면, 고개와 숨이 고정될 수 있다고 미리 보입니다. 시작을 막지는 않습니다.",
+                  "개선: **ComfyUI를 나중에 켜도 됩니다**: 리깅 창의 [이어 그리기와 리깅만 다시 (무료)]는 이미 값을 낸 그림을 그대로 두고 잘린 곳을 이어 그린 뒤 리깅만 다시 합니다. [자동 완성] 카드는 ComfyUI를 켜고 이어서 만들면 스스로 그렇게 합니다. 이어 그린 것이 원화와 맞지 않으면 그대로 고정될 수 있습니다.",
+                  "수정: **[AI 연결]의 ComfyUI를 리깅도 씁니다**: 앱에 적은 주소가 RigForge에 전해지지 않아, RigForge에 따로 등록하지 않으면 켜 두어도 쓰지 못했습니다. [ComfyUI 사용]을 끄면 RigForge도 쓰지 않습니다.",
+                  "수정: **리깅 창도 잘린 끝을 넓게 이어 그립니다**: 좁게(32~48화소) 이어 그리면 원화와 잘 맞지 않아 고개가 고정되곤 했습니다. [자동 완성]처럼 카드를 기울였을 때 보이는 만큼 그립니다.",
+                  "수정: **리깅 창에서 연결한 캐릭터가 조금 작아지던 것**: 크기로 맞추지 않고 원화에서 잰 자리에 놓습니다.",
+                  "수정: 끝난 리깅에서 [이어하기]를 누르면 오류만 나던 단추를 없앴습니다. 끝난 리깅을 `--redo rig`로 다시 시키면 오류 대신 이어 그리기와 리깅만 다시 합니다."
               ]
 }
